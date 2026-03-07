@@ -1,0 +1,44 @@
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #20b5e280;
+}
+section#login {
+    text-align: center;
+    color: rgb(19, 19, 36);
+
+}
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+#username, #password {
+    width: 200px;
+    height: 30px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+#log, #reg {
+    width: 100px;
+    height: 30px;
+    background-color: rgba(31, 203, 209, 0.795);
+    color: rgba(0, 0, 0, 0.897);
+    border: 0.5px solid #696969;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+h6 {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: rgb(0, 0, 0);
+}

@@ -8,18 +8,21 @@
 </head>
 <body>
     <section id="login">
-    <h1>Event Login</h1>
+        <h1>Event Attendance</h1>
     </section>
-    <form action="login.php" method="post">
-        <label for="username">USERNAME</label>
-        <input type="text" id="username" name="username" required>
-        <br><br>
-        <label for="password">PASSWORD</label>
-        <input type="password" id="password" name="password" required>
-        <br><br>
-        <input type="submit" id="log" value="Login" formaction="login.php">
-        <h6>Don't have an account?</h6>
-        <input type="submit" id="reg"value="Register" formaction="register.php">
-    </form>
+    <div class="form-box">
+        <form action="login.php" method="post">
+            <label for="username">USERNAME</label>
+            <input type="text" id="username" name="username" required>
+            <br><br>
+            <label for="password">PASSWORD</label>
+            <input type="password" id="password" name="password" required>
+            <br><br>
+            <input type="submit" id="log" value="Login" formaction="login.php">
+            <h6>Don't have an account?</h6>
+            <a href="register.php" id="reg"> Register</a>
+        </form>
+    </div>
+    <!-- Registration form removed. Use Register link above. -->
 </body>
 </html>

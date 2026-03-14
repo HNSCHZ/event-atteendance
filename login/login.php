@@ -30,15 +30,20 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         exit;
     }
 
-    $stmt = $pdo->prepare('SELECT id, password FROM users WHERE username = ?');
+    $stmt = $pdo->prepare('SELECT id, password, attendee_type FROM users WHERE username = ?');
     $stmt->execute([$username]);
     $user = $stmt->fetch();
 
     if ($user && password_verify($password, $user['password'])) {
-        // credentials valid
         $_SESSION['user_id'] = $user['id'];
-        echo "Login successful!";
-        // redirect or show protected content
+        $_SESSION['attendee_type'] = $user['attendee_type'];
+        if ($user['attendee_type'] === 'Administrator') {
+            header('Location: admin_dashboard.php');
+            exit;
+        } else {
+            header('Location: user_dashboard.php');
+            exit;
+        }
     } else {
         echo "Invalid username or password.";
     }
